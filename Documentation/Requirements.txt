@@ -1,0 +1,20 @@
+For your Sales Data Analysis Project, the requirements.txt file is very simple because you only used a few libraries.
+
+Python libraries:
+pandas
+matplotlib
+📌 Optional (More Professional Version)
+
+If you want to make it look more professional for GitHub, you can specify versions:
+pandas>=1.5.0
+matplotlib>=3.7.0
+📦 What this file does
+
+requirements tells Python which libraries your project needs.
+
+Anyone can install them using this command:
+pip install -r 
+
+This will install:
+pandas → for data analysis
+matplotlib → for charts and visualization
